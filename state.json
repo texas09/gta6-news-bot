@@ -1,11 +1,5 @@
 {
 "seen": [
-"f8fbb3dd239b39c2",
-"08b2f3faf7ff0ab9",
-"632571b19872c8f2",
-"4c5d9d58be3b1ab6",
-"a44be9c37f9b7cc6",
-"bc6f6f0b442c73ca",
 "8b29a52caa016923",
 "7651cc0108807be5",
 "4d2234dd697a7db4",
@@ -19999,7 +19993,13 @@
 "49f7646a9a14b398",
 "0e4a751d9cc77da1",
 "cb3547f377eaf856",
-"627319b74e735b4c"
+"627319b74e735b4c",
+"3621356d4fc40c99",
+"2dcb29dc066851b3",
+"fc0a73db61617740",
+"501c8718a9b0228b",
+"78197e401f4e20ae",
+"5a4afbe9d0c5e13a"
 ],
 "yt_ids": {
 "RockstarGames": "UC6VcWc1rAoWdBCM0JxrRQ3A"
@@ -20010,7 +20010,7 @@
 "digest_date": "2026-11-27",
 "pins_version": "e9e83d523b07",
 "short_date": "2026-11-21",
-"viral_checked": 1795861273.5579505,
+"viral_checked": 1795868475.3861415,
 "viral_ts": [
 1795305803.3536122,
 1795305806.9650474,
